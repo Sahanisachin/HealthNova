@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "79846547868",
+    "project_id": "chatbot-24ab8",
+    "storage_bucket": "chatbot-24ab8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79846547868:android:5a9a332e75ba3cea342859",
+        "android_client_info": {
+          "package_name": "com.example.chatboat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBbuLrYepJM0_AWugv3fojRtgSFCBKQqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79846547868:android:fd6a82c58c1e548a342859",
+        "android_client_info": {
+          "package_name": "com.example.chatbothealthcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBbuLrYepJM0_AWugv3fojRtgSFCBKQqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
